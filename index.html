@@ -21,7 +21,7 @@
   --bg2:#1A1A1A;
   --bg3:#222222;
   --text-primary:#F0F0EE;
-  --text-secondary:#A0A09A;
+  --text-secondary:#B0B0AA;
   --text-muted:#555;
   --border:#2A2A2A;
   --accent:var(--cmds-pink);
@@ -30,79 +30,72 @@
   --tag-text:#E985A2;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-.root{font-family:"Pretendard Variable","Pretendard","SF Pro Display",system-ui,sans-serif;background:var(--bg);color:var(--text-primary);padding:1.5rem 1rem 3rem;transition:background .25s,color .25s}
-.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem}
-.topbar-title{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}
-.toggle-btn{background:var(--accent);color:var(--accent-on);border:none;border-radius:20px;padding:4px 14px;font-size:11px;font-weight:600;font-family:inherit;cursor:pointer;transition:background .25s,color .25s}
-.hero{margin-bottom:2.5rem}
-.hero h1{font-size:26px;font-weight:700;color:var(--text-primary);line-height:1.25;margin-bottom:.35rem}
-.hero p{font-size:13px;color:var(--text-muted)}
+.root{font-family:"Pretendard Variable","Pretendard","SF Pro Display",system-ui,sans-serif;background:var(--bg);color:var(--text-primary);padding:1.75rem 1.1rem 3.5rem;transition:background .25s,color .25s}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:2.25rem}
+.topbar-title{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}
+.toggle-btn{background:var(--accent);color:var(--accent-on);border:none;border-radius:20px;padding:5px 16px;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;transition:background .25s,color .25s}
+.hero{margin-bottom:2.75rem}
+.hero h1{font-size:30px;font-weight:700;color:var(--text-primary);line-height:1.2;margin-bottom:.4rem}
+.hero p{font-size:15px;color:var(--text-muted);line-height:1.6}
 
-/* Timeline */
 .timeline{position:relative}
-.tl-spine{position:absolute;left:32px;top:8px;bottom:8px;width:1.5px;background:var(--border);transition:background .25s}
-.entry{display:grid;grid-template-columns:64px 1fr;margin-bottom:1.1rem;position:relative;z-index:1}
-.entry-dot-col{display:flex;flex-direction:column;align-items:center;padding-top:16px;gap:4px}
-.dot{width:11px;height:11px;border-radius:50%;border:2px solid var(--accent);background:var(--bg);flex-shrink:0;transition:background .25s,border-color .25s}
-.yr{font-size:10px;font-weight:600;letter-spacing:.04em;color:var(--text-muted)}
+.tl-spine{position:absolute;left:34px;top:8px;bottom:8px;width:1.5px;background:var(--border);transition:background .25s}
+.entry{display:grid;grid-template-columns:68px 1fr;margin-bottom:1.25rem;position:relative;z-index:1}
+.entry-dot-col{display:flex;flex-direction:column;align-items:center;padding-top:18px;gap:5px}
+.dot{width:12px;height:12px;border-radius:50%;border:2px solid var(--accent);background:var(--bg);flex-shrink:0;transition:background .25s,border-color .25s}
+.yr{font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--text-muted)}
 
-/* Card */
-.card{background:var(--bg);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:border-color .25s}
-.card-header{display:flex;justify-content:space-between;align-items:flex-start;padding:.85rem 1rem;cursor:pointer;user-select:none}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:14px;overflow:hidden;transition:border-color .25s}
+.card-header{display:flex;justify-content:space-between;align-items:flex-start;padding:1rem 1.1rem;cursor:pointer;user-select:none;transition:background .2s}
 .card-header:hover{background:var(--bg2)}
-.card-meta{display:flex;flex-direction:column;gap:2px}
-.card-name{font-size:15px;font-weight:700;color:var(--text-primary)}
-.card-person{font-size:11px;color:var(--text-muted)}
-.card-right{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.tag{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--tag-bg);color:var(--tag-text);padding:3px 9px;border-radius:20px;transition:background .25s,color .25s}
-.chevron{font-size:14px;color:var(--text-muted);transition:transform .25s}
+.card-meta{display:flex;flex-direction:column;gap:3px}
+.card-name{font-size:17px;font-weight:700;color:var(--text-primary)}
+.card-person{font-size:13px;color:var(--text-muted)}
+.card-right{display:flex;flex-direction:column;align-items:flex-end;gap:7px}
+.tag{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;background:var(--tag-bg);color:var(--tag-text);padding:4px 11px;border-radius:20px;transition:background .25s,color .25s}
+.chevron{font-size:15px;color:var(--text-muted);transition:transform .25s}
 .chevron.open{transform:rotate(180deg)}
 
-/* Expanded body */
-.card-body{display:none;border-top:1px solid var(--border);transition:border-color .25s}
+.card-body{display:none;border-top:1px solid var(--border)}
 .card-body.open{display:block}
 
-/* Q block */
-.q-block{border-left:2px solid var(--accent);padding:.5rem .8rem;margin:1rem 1rem .5rem;background:var(--bg2);border-radius:0 8px 8px 0;transition:background .25s,border-color .25s}
-.q-label{font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:3px}
-.q-text{font-size:14px;font-weight:700;color:var(--text-primary);line-height:1.4}
+.q-block{border-left:2.5px solid var(--accent);padding:.6rem .9rem;margin:1.1rem 1.1rem .6rem;background:var(--bg2);border-radius:0 8px 8px 0;transition:background .25s,border-color .25s}
+.q-label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:4px}
+.q-text{font-size:16px;font-weight:700;color:var(--text-primary);line-height:1.45}
 
-/* Sections */
-.section{padding:.75rem 1rem;border-bottom:1px solid var(--border)}
+.section{padding:.9rem 1.1rem;border-bottom:1px solid var(--border)}
 .section:last-child{border-bottom:none}
-.section-title{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.55rem}
-.section-body{font-size:13px;color:var(--text-secondary);line-height:1.7}
+.section-title{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.6rem}
+.section-body{font-size:15px;color:var(--text-secondary);line-height:1.75}
 .section-body strong{color:var(--text-primary);font-weight:600}
+.section-body em{font-style:italic}
 
-/* Chips */
-.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:.5rem}
-.chip{font-size:11px;padding:3px 10px;border-radius:20px;border:1px solid var(--border);color:var(--text-secondary);background:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:.6rem}
+.chip{font-size:13px;padding:4px 12px;border-radius:20px;border:1px solid var(--border);color:var(--text-secondary);background:var(--bg)}
 
-/* Grid 2col */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:.5rem}
-.grid-item{background:var(--bg2);border-radius:8px;padding:.6rem .75rem;transition:background .25s}
-.grid-item-label{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted);margin-bottom:3px}
-.grid-item-val{font-size:12px;color:var(--text-primary);line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:.6rem}
+.grid-item{background:var(--bg2);border-radius:9px;padding:.7rem .85rem;transition:background .25s}
+.grid-item-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted);margin-bottom:4px}
+.grid-item-val{font-size:13px;color:var(--text-primary);line-height:1.55}
 
-/* Thinking flow */
-.think-flow{display:flex;flex-direction:column;gap:4px;margin-top:.5rem}
-.think-step{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:var(--text-secondary)}
-.think-num{flex-shrink:0;width:18px;height:18px;border-radius:50%;background:var(--accent);color:var(--accent-on);font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;transition:background .25s,color .25s}
-.think-text{line-height:1.5}
+.think-flow{display:flex;flex-direction:column;gap:8px;margin-top:.6rem}
+.think-step{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--text-secondary)}
+.think-num{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-on);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;transition:background .25s,color .25s}
+.think-text{line-height:1.6}
+.think-text strong{color:var(--text-primary);font-weight:600}
 
-/* Impact */
-.impact-block{background:var(--bg3);border-radius:8px;padding:.65rem .8rem;margin-top:.5rem;transition:background .25s}
-.impact-block p{font-size:12px;color:var(--text-secondary);line-height:1.7}
+.impact-block{background:var(--bg3);border-radius:9px;padding:.75rem .9rem;margin-top:.6rem;transition:background .25s}
+.impact-block p{font-size:14px;color:var(--text-secondary);line-height:1.75}
+.impact-block p strong{color:var(--text-primary);font-weight:600}
 
-/* Summary */
-.summary{margin-top:2rem;background:var(--bg2);border-radius:12px;border:1px solid var(--border);padding:1.1rem;transition:background .25s,border-color .25s}
-.summary h2{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1rem}
-.flow-row{display:flex;align-items:baseline;gap:8px;margin-bottom:.55rem}
+.summary{margin-top:2.25rem;background:var(--bg2);border-radius:14px;border:1px solid var(--border);padding:1.25rem 1.25rem 1.1rem;transition:background .25s,border-color .25s}
+.summary h2{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1.1rem}
+.flow-row{display:flex;align-items:baseline;gap:9px;margin-bottom:.7rem}
 .flow-row:last-child{margin-bottom:0}
-.fl-name{font-size:12px;font-weight:700;color:var(--text-secondary);min-width:100px}
-.fl-arrow{font-size:11px;color:var(--text-muted)}
-.fl-action{font-size:13px;font-weight:700;color:var(--accent);transition:color .25s}
-.fl-q{font-size:11px;color:var(--text-muted);margin-left:2px}
+.fl-name{font-size:14px;font-weight:700;color:var(--text-secondary);min-width:110px}
+.fl-arrow{font-size:13px;color:var(--text-muted)}
+.fl-action{font-size:15px;font-weight:700;color:var(--accent);transition:color .25s}
+.fl-q{font-size:13px;color:var(--text-muted);margin-left:3px}
 </style>
 
 <div class="root" id="root">
@@ -133,7 +126,7 @@
             <div class="section-body">1876년 사서 Melvil Dewey가 고안했다. 당시 도서관은 책이 들어온 순서대로 꽂혀 있었고, 원하는 책을 찾으려면 전체를 뒤져야 했다. Dewey는 <strong>지식 자체를 10개의 대분류로 나누고, 각 분류에 숫자를 부여</strong>하면 어떤 도서관에서든 동일한 위치에서 책을 찾을 수 있다는 아이디어를 제안했다.</div>
           </div>
           <div class="section">
-            <div class="section-title">사고방식 — 10대 분류</div>
+            <div class="section-title">10대 분류</div>
             <div class="grid2">
               <div class="grid-item"><div class="grid-item-label">000</div><div class="grid-item-val">총류 · 컴퓨터</div></div>
               <div class="grid-item"><div class="grid-item-label">100</div><div class="grid-item-val">철학 · 심리학</div></div>
@@ -149,7 +142,7 @@
           </div>
           <div class="section">
             <div class="section-title">한계</div>
-            <div class="section-body">분류 체계가 고정되어 있어 <strong>새로운 학문 간 경계 영역</strong>(예: AI 윤리, 생명공학 등)을 다루기 어렵다. 또한 하나의 책이 두 주제를 동시에 다루면 어느 서랍에 넣을지 선택해야 한다. 연결은 불가능하다.</div>
+            <div class="section-body">분류 체계가 고정되어 있어 <strong>새로운 학문 간 경계 영역</strong>(예: AI 윤리, 생명공학 등)을 다루기 어렵다. 하나의 책이 두 주제를 동시에 다루면 어느 서랍에 넣을지 선택해야 한다. 연결은 불가능하다.</div>
           </div>
           <div class="section">
             <div class="section-title">오늘날의 유산</div>
@@ -171,7 +164,7 @@
           <div class="q-block"><div class="q-label">핵심 질문</div><div class="q-text">"이 생각은 무엇과 연결되는가?"</div></div>
           <div class="section">
             <div class="section-title">배경</div>
-            <div class="section-body">독일 사회학자 Niklas Luhmann은 30년간 90,000장의 메모 카드로 70권의 책과 400편의 논문을 썼다. 그는 "나는 혼자 생각하는 것이 아니다. 내 카드함과 함께 생각한다"고 말했다. <strong>지식의 위치보다 지식 사이의 관계</strong>에 집중한 최초의 시스템이다.</div>
+            <div class="section-body">독일 사회학자 Niklas Luhmann은 30년간 90,000장의 메모 카드로 70권의 책과 400편의 논문을 썼다. "나는 혼자 생각하는 것이 아니다. 내 카드함과 함께 생각한다"고 말했다. <strong>지식의 위치보다 지식 사이의 관계</strong>에 집중한 최초의 시스템이다.</div>
           </div>
           <div class="section">
             <div class="section-title">작동 방식 — 4단계</div>
